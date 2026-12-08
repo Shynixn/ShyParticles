@@ -1,5 +1,13 @@
 # Changelog
 
+## Release 1.6.0
+
+### Changes
+
+* #21 Added support for Minecraft 26.4.x
+
+---
+
 ## Release 1.5.0
 
 ### Changes
